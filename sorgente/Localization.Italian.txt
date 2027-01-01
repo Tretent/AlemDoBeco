@@ -102,32 +102,32 @@ ADDNVEG,Collocare i segnalini <color=green>vegetazione</color> come indicato.
 ADDSEC,Collocare il <color=orange>passaggio segreto</color> come indicato.
 ADDPERSON,Collocare il segnalino persona come indicato.
 REMOVEPERSON,Rimuovere il segnalino persona dal tabellone.
-TESTWILL,Effettua una prova ({will}).
-TESTWILL1,Effettua una prova ({will}: 1).
-TESTWILL2,Effettua una prova ({will}: 2).
-TESTWILL3,Effettua una prova ({will}: 3).
-TESTLORE,Effettua una prova ({lore}).
-TESTLORE1,Effettua una prova ({lore}: 1).
-TESTLORE2,Effettua una prova ({lore}: 2).
-TESTLORE3,Effettua una prova ({lore}: 3).
-TESTINFLUENCE,Effettua una prova ({influence}).
-TESTINFLUENCE1,Effettua una prova ({influence}: 1).
-TESTINFLUENCE2,Effettua una prova ({influence}: 2).
-TESTINFLUENCE3,Effettua una prova ({influence}: 3).
-TESTOBSERVATION,Effettua una prova ({observation}).
-TESTOBSERVATION1,Effettua una prova ({observation}: 1).
-TESTOBSERVATION2,Effettua una prova ({observation}: 2).
-TESTOBSERVATION3,Effettua una prova ({observation}: 3).
+TESTWILL,({will})
+TESTWILL1,({will}: 1)
+TESTWILL2,({will}: 2)
+TESTWILL3,({will}: 3)
+TESTLORE,({lore})
+TESTLORE1,({lore}: 1)
+TESTLORE2,({lore}: 2)
+TESTLORE3,({lore}: 3)
+TESTINFLUENCE,({influence})
+TESTINFLUENCE1,({influence}: 1)
+TESTINFLUENCE2,({influence}: 2)
+TESTINFLUENCE3,({influence}: 3)
+TESTOBSERVATION,({observation})
+TESTOBSERVATION1,({observation}: 1)
+TESTOBSERVATION2,({observation}: 2)
+TESTOBSERVATION3,({observation}: 3)
 ADDTILE,Collocare la tessera <color=#a73>
 DELTILE,Rimuovere la tessera <color=#a73>
-TESTAGILITY,Effettua una prova ({agility}).
-TESTAGILITY1,Effettua una prova ({agility}: 1).
-TESTAGILITY2,Effettua una prova ({agility}: 2).
-TESTAGILITY3,Effettua una prova ({agility}: 3).
-TESTSTRENGTH,Effettua una prova ({strength}).
-TESTSTRENGTH1,Effettua una prova ({strength}: 1).
-TESTSTRENGTH2,Effettua una prova ({strength}: 2).
-TESTSTRENGTH3,Effettua una prova ({strength}: 3).
+TESTAGILITY,({agility})
+TESTAGILITY1,({agility}: 1)
+TESTAGILITY2,({agility}: 2)
+TESTAGILITY3,({agility}: 3)
+TESTSTRENGTH,({strength})
+TESTSTRENGTH1,({strength}: 1)
+TESTSTRENGTH2,({strength}: 2)
+TESTSTRENGTH3,({strength}: 3)
 ENDTILE,</color> come indicato.
 JAGUAR,Inserisci {c:QItemUnOncaDeObidiana}
 SERPENTE,Inserisci {c:QItemUnCobraDeCitrino}
@@ -1713,7 +1713,7 @@ EventAdicionarBuscaEscritorioC.text,"Il tappeto è steso alla perfezione, ma un 
 EventAdicionarInteteracaoEscreitorio.text,"La sedia è nuova e sembra molto comoda.\n\n{qst:ADDINT}"
 EventAdicionarBuscaEscritorioE.text,"Sulla scrivania ci sono diverse cose.\n\n{qst:ADDSEA}"
 TokenInteracaoEscritorio.text,Sembra una sedia molto comoda.
-EventInteracaoEscritorio.text,"La sedia è molto vecchia, ma davvero comoda.\n\n{qst:TESTOBSERVATION}"
+EventInteracaoEscritorio.text,"La sedia è molto vecchia, ma davvero comoda {qst:TESTOBSERVATION}."
 EventInteracaoEscritorio.button1,0 {success}
 EventInteracaoEscritorio.button2,1 {success}
 EventInteracaoEscritorio.button3,2 o più {success}
@@ -1722,7 +1722,7 @@ EventRemoverInteracaoEscritorio.text,"Il tempo e il tuo peso hanno chiesto tropp
 EventInteracaoEscritorio1.text,"Dopo un po’ di riposo ti accorgi che, nonostante il forte odore d’incenso, non ne vedi la fonte.\nTi guardi intorno e noti un quadro leggermente fuori posto in questa stanza così sobria.\n\n{qst:ADDSEA}"
 EventInteracaoEscritorio2.text,"A ben guardare… non vedi la fonte di tutto quell’odore d’incenso.\nOra, dalla sedia, noti delle fessure sotto 2 dei quadri che ti circondano.\n\n{qst:ADDNSEA}\n{qst:REC1CLUE}"
 TokenInteracaoLadeira.text,Un punto difficile da attraversare, per via del fango e delle pietre.
-EventInteracaoLadeira.text,"Salire o scendere da qui è difficile.\n\n{qst:TESTAGILITY2}\n\nSe hai successo, riesci a passare da un lato all’altro senza problemi e diventi concentrato.\nSe fallisci, scivoli e cadi nella parte bassa (lato destro) di quest’area; subisci 2 {qst:FDDAMAGES}."
+EventInteracaoLadeira.text,"Salire o scendere da qui è difficile {qst:TESTAGILITY2}.\n\nSe hai successo, riesci a passare da un lato all’altro senza problemi; diventa concentrato.\nSe fallisci, scivoli e cadi nella parte bassa (lato destro) di quest’area; subisci 2 {qst:FDDAMAGES}."
 EventBuscaArmazemChave1.button1,{qst:CONTINUE}
 EventReceberNada.text,Trovi un sacchetto di stoffa dall’odore pessimo.
 EventReceberEspinhos.text,"Trovi un sacco di tessuto grezzo.\nQuando ci infili la mano, senti centinaia di punte trafiggerti.\n\n{qst:SUFFER2} {qst:FDDAMAGES} {qst:NGSAGILITY}\n\nLasci cadere il sacco a terra e ti accorgi che sono centinaia di spine di qualche pianta."
@@ -1743,7 +1743,7 @@ SpawnArmazem4.text,"<i>Un altro intruso!</i>\n\n{qst:M01}"
 Token1BuscaBecoInicioW.text,La luce della luna lascia vedere qualcosa sul muro.
 Event1BuscaBecoInicioW1.text,"Quando siete passati prima del tramonto, questa cosa non si vedeva affatto.\n\nAvvicinandoti, ti accorgi che è una macchia a forma di mano aperta.\nQuando la tocchi, capisci che non è una macchia sul muro, ma un’ombra che copre anche la tua mano. Eppure non c’è nulla che la proietti.\n\n{qst:REC2CLUE}"
 Token1BuscaBecoInicioW2.text,C’è qualcosa tra i 2 bidoni.
-Event1BuscaBecoInicioW2Remover.text,"La luce della luna lascia lo spazio tra i bidoni molto in ombra. Cerchi di scrutarvi dentro.\n\n{qst:TESTOBSERVATION2}"
+Event1BuscaBecoInicioW2Remover.text,"La luce della luna lascia lo spazio tra i bidoni molto in ombra. Cerchi di scrutarvi dentro {qst:TESTOBSERVATION2}."
 Event1BuscaBecoInicioW2Falhar2.text,"All’inizio non capisci cosa sia e ti avvicini per guardare meglio.\n\nAppoggi la mano al muro e ti sporgi in avanti.\n\nLa mano scivola e finisci con la faccia su un pezzo di stoffa stropicciato e puzzolente.\n\n{qst:DAZED}"
 Event1BuscaBecoInicioW2Falhar1.text,Guardi, e hai la certezza di aver visto soltanto la sagoma di un pezzo di legno con un chiodo.
 Event1BuscaBecoInicioW2Passar.text,I tuoi occhi non ti hanno ingannato: noti qualcosa di insolito in quel piccolo spazio.
@@ -1755,7 +1755,7 @@ Event1BuscaBecoInicioW3.text,"Quando siete passati prima del tramonto, questa co
 Event1BuscaBecoInicioW4.text,"Quando siete passati prima del tramonto, questa cosa non si vedeva affatto.\n\nAvvicinandoti, ti accorgi che è una macchia a forma di mano aperta.\n\nChe sia una specie di segnale?\n\n{qst:REC1CLUE}"
 Event1BecoInicioAdicionarBusca3.text,La luce della luna lascia vedere qualcosa sul muro.
 EventBuscaArmazemN2.text,"Osservando la cassa, si direbbe che qualcuno vi abbia gettato della carta… ma sembra meno profonda di quanto dovrebbe.\n\nManeggiandola, rimuovi un doppio fondo e scopri qualcosa nascosto lì sotto."
-EventSumirBeco.text,"La luna prosegue la sua traiettoria nel cielo.\n\nLe ombre del vicolo si spostano e la porta comincia a svanire.\n\nTutti gli investigatori che si trovano nel vicolo devono correre nella casella successiva.\n\n{qst:TESTAGILITY2}\nSe fallisci, subisci 2 {qst:FDDAMAGES}.\n\n{qst:DELTILE}{c:Tile1BecoInicio}</color>."
+EventSumirBeco.text,"La luna prosegue la sua traiettoria nel cielo.\n\nLe ombre del vicolo si spostano e la porta comincia a svanire.\n\nOgni investigatore nel vicolo deve correre nella casella successiva ed effettua una prova di {agility}: 2.\nSe fallisce, subisce 2 {qst:FDDAMAGES}.\n\n{qst:DELTILE}{c:Tile1BecoInicio}</color>."
 EventBuscaArmazemS2.text,Apri la cassa e vedi una vecchia scatoletta di pesce, insieme a qualcos’altro…
 EventCultistaFoge.text,"<i>Aspetta! Calma! Nessuno mi aveva detto che avrei dovuto battermi e prenderle per… per… se sei qui, lo sai, no?\n\nIo me ne vado!\n\nGli altri sono là dentro.</i>\n\n{qst:REC2CLUE}\n\n<i>… non sono venuto qui per questo…</i>\n\nSi dirige verso un angolo più buio e scompare tra le ombre."
 EventCultistaChave.text,"Il cultista cade a terra.\n\nOsservando il cadavere, noti un rigonfiamento nella tasca laterale delle sue vesti."
@@ -1771,7 +1771,7 @@ EventEvidenciaIncriminadora.text,"Nella scatola c’è un foglio.\n\nÈ un lungo
 Event1BuscaECozinhaNada.text,Ma era solo un’impressione.
 Event1BuscaECozinhaPista1.text,"A parte il barile, qui non c’è niente.\n\nMa è il barile stesso a essere strano.\n\nÈ pieno di banane. In casa di una persona molto ricca potrebbe passare inosservato. Ma, considerati il periodo dell’anno e il luogo, che cosa ci fa qui?\n\n{qst:REC1CLUE}"
 Event1BuscaECozinhaDano.text,"Ispezionando questo punto, non trovi nulla di particolare a parte il barile.\n\nProvi ad aprirlo per vedere che cosa contiene.\nIl coperchio si stacca e per poco non svieni per l’orribile fetore di carne putrida che ne esce.\n\n{qst:SUFFER1} {qst:FDDAMAGE}."
-Event1BuscaNCozinhaTeste.text,"L’anta sembra un po’ incastrata e serve un minimo di forza per aprirla.\n\n{qst:TESTSTRENGTH}"
+Event1BuscaNCozinhaTeste.text,"L’anta sembra un po’ incastrata e serve un minimo di forza per aprirla {qst:TESTSTRENGTH}."
 Event1BuscaNCozinhaItensCristaleiraNada1.text,No. Solo bicchieri e tazze.
 Event1BuscaNCozinhaItensCristaleira.text,"La cristalliera oscilla un po’ e molti oggetti fragili tintinnano, ma non cadono.\n\nControlli se c’è dell’altro."
 Event1BuscaNCozinhaItensCristaleiraPista1.text,"Trovi una lista della spesa con viveri e prodotti per la pulizia.\n\nAccanto alle voci sono segnate delle date: se indicano quando le cose sono state acquistate, chi occupa questo posto deve essere qui da quasi 1 anno.\n\n{qst:REC1CLUE}"
@@ -1780,14 +1780,14 @@ Event1BuscaNCozinhaTesteFalha.text,Ci metti abbastanza forza da far oscillare la
 Event1BuscaNCozinhaTeste1FalhaExcesso.text,"Ci metti molta forza. L’anta incastrata resiste un istante, poi si apre di colpo.\n\nLa spinta è tale che l’intera cristalliera oscilla e si rovescia su di te. Per non farla cadere con un gran fracasso la sorreggi con tutto il corpo, e i vetri dei ripiani ti provocano ferite profonde.\n\n{qst:SUFFER2} {qst:FUDAMAGES}.\n\nNon trovi nulla di utile."
 Token1BuscaECorredor.text,C’è un rigonfiamento sotto il tappeto.
 Event1BuscaOCorredorCulto.text,Una specie di altare è stato improvvisato dentro e attorno a un mobile.
-Event1BuscaOCorredorCultoBusca.text,"Ti avvicini all’altare e ne emana qualcosa che ti fa girare la testa e ti annebbia la vista.\n\n{qst:TESTWILL2}"
+Event1BuscaOCorredorCultoBusca.text,"Ti avvicini all’altare e ne emana qualcosa che ti fa girare la testa e ti annebbia la vista {qst:TESTWILL2}."
 Event1BuscaOCorredorCultoBuscaFalha.text,"Il fondo del mobile si fa più scuro e gli oggetti al suo interno diventano molto più nitidi.\n\nI ripiani cominciano a crescere e tu ne segui la crescita con lo sguardo.\n\nVedi il ripiano più basso allungarsi verso di te, finché diventa il pavimento stesso su cui poggi i piedi.\n\nTi assale il panico, non solo per quell’altare ormai gigantesco, ma perché ormai sei un piccolo sacrificio, pronto a versare il suo sangue davanti a esso.\n\n{qst:SUFFER2} {qst:FUDAMAGES} {qst:NGSWILL}"
 Event1BuscaOCorredorCultoBuscaSucesso.text,"Senti solo un leggero capogiro e riesci ad avvicinarti all’altare improvvisato.\n\nQualcosa attira la tua attenzione."
 Event1BuscaOCorredorMovel.text,"Il mobile contiene molti oggetti.\nSembrano suddivisi per ripiano.\n\nUno attira più degli altri la tua attenzione."
 Event1BuscaOCorredorMovelTesteSucesso.text,"Afferri l’oggetto in un lampo e l’occhio non sembra essersene accorto.\n\nSi richiude, e il mobile emette un suono basso e lento, come il muggito di una mucca.\n\nIl mobile si muove e una grata comincia a chiudersi, comparsa dal nulla.\n\nMa tu avevi già preso ciò che volevi."
-Event1BuscaOCorredorMovelTeste1.text,"Allunghi la mano verso il ripiano.\n\nQuando stai per prendere ciò che avevi visto, nel ripiano si apre una crepa accanto alla tua mano. La crepa cresce fino alle dimensioni di una matita. Si allarga e, al suo interno, appare un grande occhio.\n\n{qst:SUFFER2} {qst:FDHORRORS} {qst:NGSWILL}\n\n{qst:TESTAGILITY3}"
-Event1BuscaOCorredorMovelTeste3.text,"Allunghi la mano verso il ripiano.\n\nQuando stai per prendere ciò che avevi visto, il legno accanto all’oggetto comincia a gonfiarsi e a deformarsi. La protuberanza cresce fino a prendere la forma di un grande orecchio, parallelo al ripiano.\nSenti che non è inerte, e che non sta nemmeno cercando di cogliere dei suoni. Una voce, nella tua mente, domanda: <i>chi sei?</i>\n\n{qst:TESTWILL2}"
-Event1BuscaOCorredorMovelTeste2.text,"Allunghi la mano verso il ripiano.\n\nQuando stai per prendere ciò che avevi visto, prima che tu possa fare qualsiasi cosa, il ripiano si deforma in un grosso ago che ti trapassa il palmo e penetra fino a metà del polso.\n\n{qst:SUFFER1} {qst:FDDAMAGE} {qst:NGWILL}\n\nSenti che non ti sta soltanto facendo male: sta anche cercando qualcosa nella tua mente, qualcosa di molto antico.\n\n{qst:TESTLORE2}"
+Event1BuscaOCorredorMovelTeste1.text,"Allunghi la mano verso il ripiano.\n\nQuando stai per prendere ciò che avevi visto, nel ripiano si apre una crepa accanto alla tua mano. La crepa cresce fino alle dimensioni di una matita. Si allarga e, al suo interno, appare un grande occhio.\n\n{qst:SUFFER2} {qst:FDHORRORS} {qst:NGSWILL}\n\nProvi comunque ad afferrare l’oggetto {qst:TESTAGILITY3}."
+Event1BuscaOCorredorMovelTeste3.text,"Allunghi la mano verso il ripiano.\n\nQuando stai per prendere ciò che avevi visto, il legno accanto all’oggetto comincia a gonfiarsi e a deformarsi. La protuberanza cresce fino a prendere la forma di un grande orecchio, parallelo al ripiano.\nSenti che non è inerte, e che non sta nemmeno cercando di cogliere dei suoni. Una voce, nella tua mente, domanda: <i>chi sei?</i> {qst:TESTWILL2}."
+Event1BuscaOCorredorMovelTeste2.text,"Allunghi la mano verso il ripiano.\n\nQuando stai per prendere ciò che avevi visto, prima che tu possa fare qualsiasi cosa, il ripiano si deforma in un grosso ago che ti trapassa il palmo e penetra fino a metà del polso.\n\n{qst:SUFFER1} {qst:FDDAMAGE} {qst:NGWILL}\n\nSenti che non ti sta soltanto facendo male: sta anche cercando qualcosa nella tua mente, qualcosa di molto antico {qst:TESTLORE2}."
 Event1BuscaOCorredorMovelTeste1Falha.text,"Ti ha visto!\n\nL’occhio si spalanca, poi si chiude.\n\nVedi una grata comparire dal nulla e serrarsi, bloccando il mobile.\n\nFai appena in tempo a ritrarre la mano e a far cadere qualcosa a terra."
 Event1BuscaOCorredorMovelTeste2Falha.text,"La ricerca nella tua mente è finita.\n\nL’ago si ritrae lentamente, causandoti ancora più dolore.\n\n{qst:SUFFER1} {qst:FUDAMAGE}.\n\nVedi una grata comparire dal nulla e serrarsi, bloccando il mobile.\n\nFai appena in tempo a ritrarre la mano e a far cadere qualcosa a terra."
 Event1BuscaOCorredorMovelTeste3Falha.text,"Tardi a rispondere, e quella cosa orrenda rientra nel ripiano.\n\nVedi una grata comparire dal nulla e serrarsi, bloccando il mobile.\n\nFai appena in tempo a ritrarre la mano e a far cadere qualcosa a terra."
@@ -1804,7 +1804,7 @@ EventItemChao.text,Ti chini in un lampo e raccogli l’oggetto caduto a terra.
 Event1BuscaOCorredorCultoBuscaSucessoChave.text,"Guardando bene, si nota che gli oggetti sui ripiani seguono una disposizione precisa.\n\nTutto sembra formare un grande cerchio verticale con qualcosa al centro.\n\nNel cerchio più grande, 16 fiale contengono un liquido rosso scuro. In quello più piccolo, 6 ciotoline contengono erbe diverse.\n\nAl centro c’è anche un sacchettino da cui sporge quasi del tutto qualcosa."
 Event1BuscaOCorredorCultoBuscaSucessoComum.text,"Guardando bene, si nota che gli oggetti sui ripiani seguono una disposizione precisa.\n\nTutto sembra formare un grande cerchio verticale con qualcosa al centro.\n\nNel cerchio più grande, 16 fiale contengono un liquido rosso scuro. In quello più piccolo, 6 ciotoline contengono erbe diverse.\n\nAl centro c’è una pergamena."
 EventBuscaArmazemChave0.text,Il resto del magazzino non ha nulla di particolare, ma il contenuto della cassa sembra essere stato sistemato con cura.
-Event1BuscaECorredorAcao.text,"Un’asse sotto il tappeto sembra incastrata molto male.\nPotrebbe esserci qualcosa sotto il pavimento.\n\n{qst:TESTSTRENGTH2}\n\nSe possiedi {c:QItemCmPa}, {c:QItemCmPaDeCarvao} o {c:QItemCmPeCabra}, tira 1 dado aggiuntivo."
+Event1BuscaECorredorAcao.text,"Un’asse sotto il tappeto sembra incastrata molto male.\nPotrebbe esserci qualcosa sotto il pavimento {qst:TESTSTRENGTH2}.\n\nSe possiedi {c:QItemCmPa}, {c:QItemCmPaDeCarvao} o {c:QItemCmPeCabra}, tira 1 dado aggiuntivo."
 Event1BuscaECorredorAcaoFalha.text,"L’appoggio sull’asse ti scivola e cadi a terra.\n\n1 oggetto comune in tuo possesso cade nello spazio sotto il pavimento di questa stanza."
 Event1BuscaECorredorAcaoSucesso.text,"L’asse resiste, ma alla fine si stacca dal pavimento insieme a una seconda.\n\nInfili la mano e prendi qualcosa che era nascosto lì."
 Event1BuscaECorredorAcaoSucessoPistas.text,"Prendi una busta.\n\nContiene i nomi di tutti i {var:Cultistas} cultisti presenti in questo posto.\nDice che devono restare qui finché tutti gli obiettivi in città non saranno raggiunti e poi comprare i biglietti per “laggiù” il prima possibile.\n\n{qst:REC3CLUE}"
@@ -1833,7 +1833,7 @@ EventBuscaJardimChave.text,"Guardi e vedi resti di ogni genere.\n\nSembra quasi 
 EventBuscaJardimNada.text,"Guardi e vedi una sfera biancastra quasi perfetta.\n\nÈ proprio un uovo in un nido.\nUn guscio d’uovo."
 EventBuscaJardimPista.text,"Piantato nella terra, un mazzo di piume colorate forma un pennacchio impossibile.\n\nPiume di vario tipo, dimensione e colore.\nIn questo paese non esistono così tante specie di uccelli.\n\n{qst:REC1CLUE}"
 TokenJardimE.text,Qui è particolarmente buio.
-EventBuscaJardimTeste.text,"È molto difficile vedere qualcosa, tra le erbacce e l’oscurità.\n\n{qst:TESTOBSERVATION3}\n\nSe possiedi una fonte di luce, tira 1 dado aggiuntivo."
+EventBuscaJardimTeste.text,"È molto difficile vedere qualcosa, tra le erbacce e l’oscurità {qst:TESTOBSERVATION3}.\n\nSe possiedi una fonte di luce, tira 1 dado aggiuntivo."
 EventBuscaJardimTesteFalha.text,"Non riesci a vedere bene e finisci per ferirti con qualcosa sul terreno.\n\n{qst:SUFFER1} {qst:FDDAMAGE}."
 EventBuscaJardimTesteSucessoChave.text,Ti ci vuole un po’ di tempo, ma alla fine trovi qualcosa.
 EventBuscaJardimTesteItem.text,Quasi per caso trovi qualcosa, in questo punto dove è difficile vedere e muoversi.
@@ -1848,7 +1848,7 @@ SpawnJardim22.text,"Una persona è in piedi e fissa un cielo profondamente buio.
 SpawnJardim23.text,"Una persona sta vomitando su un cespuglio.\n\n{qst:M01}"
 SpawnJardim24.text,"Qualcuno sembra sentirsi male accanto a un cespuglio.\n\n{qst:M01}"
 TokenBuscaJardim22.text,Qui si accende un falò, ma ora è spento.
-EventCultoJardim.text,"Ora il fuoco è spento, ma da poco tempo.\nC’è un forte odore di erbe bruciate.\nÈ nauseabondo.\n\n{qst:TESTSTRENGTH2}"
+EventCultoJardim.text,"Ora il fuoco è spento, ma da poco tempo.\nC’è un forte odore di erbe bruciate.\nÈ nauseabondo {qst:TESTSTRENGTH2}."
 EventCultoJardimFalha.text,"L’odore è fortissimo.\nVedi gli edifici e il cielo ruotare attorno a te."
 EventCultoJardimFalhaHorror.text,"Il mondo vortica e si restringe su di te.\nUn profondo senso di claustrofobia ti travolge.\n\n{qst:SUFFER2} {qst:FDHORRORS}."
 EventCultoJardimFalhaHorror2.text,"Ciò che vortica meno è il cielo.\nGuardi in alto e vedi le stelle trasformarsi in linee sottili che prendono la forma di qualcosa e poi svaniscono. Resta soltanto una grande oscurità, che scende verso di te per inghiottirti.\n\n{qst:SUFFER1} {qst:FDHORROR}."
@@ -1895,14 +1895,14 @@ TokenBuscaEscritorioN.text,Un quadro sembra fissato alla parete per un lato.
 EventEscritorioN.text,"Quando lo maneggi, il quadro si apre come una finestra e rivela una nicchia nella parete.\n\nC’è qualcosa…"
 EventEscritorioNada.text,"Vedi una piccola scultura a forma di serpente.\n\nÈ verdognola, fatta di qualche tipo di metallo.\n\nLa prendi e fai scorrere il dito lungo il corpo.\n\nQuando arrivi vicino alla testa, il serpente scatta e ti morde il dito.\n\n{qst:POISONED}\n\nCade a terra e striscia verso un buco nel pavimento."
 TokenBuscaEscritorioE.text,La scrivania è di quelle con la ribalta. Dentro ci sono diverse cose.
-EventCultoEscritorio.text,"Ti avvicini al mobile e ti accorgi che è un piccolo altare.\nMa c’è dell’altro.\n\nTi accosti per vedere e senti come una grande mano, o una corda, avvolgerti il corpo e stringerlo.\n\n{qst:TESTSTRENGTH2}"
+EventCultoEscritorio.text,"Ti avvicini al mobile e ti accorgi che è un piccolo altare.\nMa c’è dell’altro.\n\nTi accosti per vedere e senti come una grande mano, o una corda, avvolgerti il corpo e stringerlo {qst:TESTSTRENGTH2}."
 EventEscritorioFalha.text,"La presa ti stringe fino al limite, quasi a spezzarti.\n\n{qst:SUFFER2} {qst:FDDAMAGES}."
 EventEscritorioComum.text,"Resisti alla stretta e la presa ti lascia andare.\nGli oggetti dell’altare si sparpagliano e si rompono.\nMa uno è rimasto lì in mezzo, inerte."
 EventGlobo.text,"Prendi una sfera di legno grande come un’arancia.\n\nPorta simboli di qualche cultura precolombiana.\n\n{qst:REC2CLUE}"
 EventEscritorioBuscaComum.text,Fogli con scarabocchi senza senso, penne, un calamaio, diari inutili… ah!
 TokenBuscaEscritorioC.text,C’è qualcosa sotto il tappeto.
 EventTapeteCura.text,"Nel buco c’è un barattolo di vetro con il coperchio, che contiene quelle che sembrano lucciole.\n\nLo tiri fuori e lo osservi. Pare non esserci altro che aria, ma le luci appaiono e scompaiono in punti diversi.\n\nQuando lo apri, le luci smettono di lampeggiare e restano accese. Volano fuori dal barattolo e si avvicinano alla testa di ogni investigatore. Sentite un leggero dolore, seguito da un calore confortante.\n\nOgni investigatore gira a faccia in giù tutti i propri <b>orrori</b>."
-EventCultistasFogo.text,"Il cultista, ancora in piedi, guarda verso l’alto e apre le braccia, con i palmi rivolti al cielo.\n\nUn’ombra scurissima gli esce dal volto e dalle mani.\n\nUn vento freddo vi attraversa tutti, proveniente da ogni direzione.\n\nSentite un rumore forte e strano. Accade qualcosa, e il fuoco divampa in molti punti dell’enorme area della fabbrica; uno dei focolai è più vicino a voi.\n\nCollocare 1 fuoco in ogni casella della stanza <color=#a73>{c:Tile1Barracao}</color>."
+EventCultistasFogo.text,"Il cultista, ancora in piedi, guarda verso l’alto e apre le braccia, con i palmi rivolti al cielo.\n\nUn’ombra scurissima gli esce dal volto e dalle mani.\n\nUn vento freddo vi attraversa tutti, proveniente da ogni direzione.\n\nSentite un rumore forte e strano. Accade qualcosa, e il fuoco divampa in molti punti dell’enorme area della fabbrica; uno dei focolai è più vicino a voi.\n\nCollocare 1 incendio in ogni casella della stanza <color=#a73>{c:Tile1Barracao}</color>."
 EventTapete.text,"Sollevato il tappeto, trovi una piccola asse che copre un buco nel pavimento.\n\nNel buco c’è qualcosa…"
 EventSaidaIncompleta.text,Dovete andarvene, ma non avete informazioni sufficienti.
 EventSaidaCompleta.text,"Temete di non avere tutte le informazioni, ma non vi resta molto tempo per cercarne altre.\n\nDovete andarvene subito!"
@@ -2067,7 +2067,7 @@ EventNadaBuscaRio3.text,In questa zona non ci sono molte pietre: questa deve ess
 EventPistaRio3.text,"La pietra sembra essere stata una sfera, poi spezzata a metà.\nIl lato scheggiato non ha nulla di particolare.\nSu quello sferico c’è un pittogramma che ricorda un tentacolo e percorre quasi tutta la superficie.\n\n{qst:REC1CLUE}"
 EventPista2Rio3.text,"Ti spaventi nel vedere che è un pezzo di testa, dalle sopracciglia alla sommità del cranio.\nI capelli e la carne sono ancora attaccati all’osso.\n\n{qst:SUFFER1} {qst:FDHORROR} {qst:NGWILL}\n\nIl taglio è quasi perfettamente dritto, probabilmente opera di una lama.\nMentre maneggi il reperto, senti qualcosa pungerti leggermente il dito. È una scheggia di ossidiana. Forse viene dall’arma.\n\n{qst:REC2CLUE}"
 TokenBuscaRio4.text,Qualcosa è incastrato tra le pietre che formano il passaggio sul fiume.
-EventTesteBuscaRio4.text,"Con cautela, potresti riuscire a prenderlo.\n\n{qst:TESTAGILITY2}"
+EventTesteBuscaRio4.text,"Con cautela, potresti riuscire a prenderlo {qst:TESTAGILITY2}."
 EventFalhaBuscaRio4.text,"Riesci a prenderlo, ma i piedi ti scivolano sulle pietre.\n\nPer lo spavento lasci la presa, e la corrente se lo porta via per sempre."
 EventSucessoBuscaRio4.text,Anche se le pietre sono scivolose, riesci a prendere qualcosa.
 EventPistaRio4.text,"Quella che hai preso era una camicia strappata, incastrata sotto una pietra… completamente inutile.\n\nTi rendi conto però che la pietra sopra la camicia non sembra appartenere a quel passaggio.\n\nLe altre pietre sono numerose, di dimensioni regolari, lisce e incrostate di alghe; quella invece era molto più grande, senza alghe e coperta di pittogrammi.\nA guardarla meglio, diresti che è stata scagliata lì. Per dimensioni e peso, ci sarebbe voluta un’antica macchina da guerra, o un essere di forza smisurata.\n\n{qst:REC2CLUE}"
@@ -2104,13 +2104,13 @@ EventPistaBusca1Arvores.text,"Sono 2 anelli di una catena di pietra. Sono molto 
 EventHorrorBusca1Arvores.text,"Prendi un foglio con un disegno e uno scarabocchio che va dal disegno al bordo della pagina.\nIl disegno è fatto molto male, ma sembra raffigurare un serpente con le braccia, una lancia e una persona sulla punta della lancia.\n\nLa paura ti raggiunge quando capisci che i racconti di quell’uomo ubriaco e spaventato al bar potrebbero essere più veri di quanto aveste creduto.\n\n{qst:SUFFER2} {qst:FDHORRORS} {qst:NGSWILL}\n\n{qst:REC1CLUE}"
 AGIRPONTE,È un ponte di corde e si può far crollare.
 TokenInteracaoPonteS.text,{qst:AGIRPONTE}
-EventInteracaoPonte.text,"Le corde all’estremità del ponte possono essere tagliate o sciolte.\n\n{qst:TESTSTRENGTH}\nSe possiedi un’<i>Arma da Taglio</i>, tira 1 dado aggiuntivo; se possiedi un’<i>Arma Pesante</i>, tira invece 2 dadi aggiuntivi."
+EventInteracaoPonte.text,"Le corde all’estremità del ponte possono essere tagliate o sciolte {qst:TESTSTRENGTH}.\nSe possiedi un’<i>Arma da Taglio</i>, tira 1 dado aggiuntivo; se possiedi un’<i>Arma Pesante</i>, tira invece 2 dadi aggiuntivi."
 TokenInteracaoPonteN.text,{qst:AGIRPONTE}
 EventInteracaoPonteFalha.text,Il ponte oscilla, ma resta al suo posto.
 EventInteracaoPonteSucesso.text,"Al tuo ultimo tentativo, una delle corde si spezza.\nQuel lato del ponte si stacca su entrambe le sponde del crepaccio, e anche i bordi del crepaccio cedono. Il ponte precipita, seguito da una frana di pietre.\n\nOgni investigatore nella stanza <color=#a73>{c:TilePonte}</color> muove la propria miniatura nella casella adiacente più vicina fuori da essa.\n\n{qst:SUFFER1} {qst:FDDAMAGE} {qst:NGAGILITY}\n\nEliminare ogni mostro nella stanza <color=#a73>{c:TilePonte}</color>."
 EventCairPonte.text,Rimuovere la tessera <color=#a73>{c:TilePonte}</color> dal tabellone.
 TokenInteracaoPassagem.text,Anche se l’albero è largo, passarci sopra non è facile.
-EventInterassaoPassagem.text,"L’albero è molto scivoloso e il crepaccio è profondissimo.\n\n{qst:TESTOBSERVATION2}"
+EventInterassaoPassagem.text,"L’albero è molto scivoloso e il crepaccio è profondissimo {qst:TESTOBSERVATION2}."
 EventSucessoIntereassaoPassagem.text,Con molta cautela riesci ad attraversare il ponte improvvisato.
 EventFalha1InterassaoPassagem.text,"Scivoli, ma riesci a restare in equilibrio.\nNon riesci ad avanzare.\n{qst:FOCUSED}"
 EventFalha2InterassaoPassagem.text,"Scivoli, e la paura ti paralizza.\nNon riesci ad avanzare.\n{qst:STUNNED}"
@@ -2194,7 +2194,7 @@ EventAdicionarExploracaoPoco1.text,"In questo luogo rustico c’è una porta, ne
 EventAdicionarPoco.text,"Il luogo sembra allo stesso tempo costruito e naturale.\nLe pareti paiono scolpite, ma il pavimento sembra di roccia naturale e forma una piccola pozza, o un laghetto, con al centro <i>quasi</i> un’isoletta.\nIl soffitto è alto e dei punti azzurri e gialli illuminano l’ambiente, senza che si capisca che cosa siano.\nNell’acqua ci sono ossa umanoidi.\nNella parete nord c’è una porta, o un portone, ma dalle crepe si vedono grandi pietre crollate dall’altra parte.\n\n{qst:ADDTILE}{c:TilePoco}{qst:ENDTILE}"
 EventTeleporteTlaloc.text,"Non sentite e non vedete assolutamente nulla.\nPoi vi sembra di essere trascinati da una corrente fortissima, e i vostri corpi perdono peso.\nVi fermate. I vostri piedi toccano un suolo saldo e siete in piedi.\nPoi, nulla…\n\nAttorno a voi echeggia il suono di gocce d’acqua.\nGli occhi vi bruciano e cominciate a vedere delle luci, ma tutto è ancora sfocato."
 EventAdicionarPassagemPoco.text,"Nella parete ovest c’è un piccolo buco.\n\n{qst:ADDSEC}"
-EventExploracaoPoco2Teste.text,"Il tunnel è molto stretto e basso: devi strisciare per attraversarlo.\n\nCi sono pietre appuntite da ogni parte.\nDevi procedere con molta cautela.\n\n{qst:TESTOBSERVATION}"
+EventExploracaoPoco2Teste.text,"Il tunnel è molto stretto e basso: devi strisciare per attraversarlo.\n\nCi sono pietre appuntite da ogni parte.\nDevi procedere con molta cautela {qst:TESTOBSERVATION}."
 EventExploracaoPoco2Sucesso.text,Il tunnel è lungo, ma riesci ad attraversarlo.
 EventAdicionarEsqueleto.text,"La stanza è piccola. Non c’è polvere, ma ci sono i resti dello scheletro di qualche creatura e dei vasi rotti.\nTorce nuovissime illuminano il luogo.\n\n{qst:ADDTILE}{c:TileEsqueleto}{qst:ENDTILE}"
 TokenExploracaoPoco2.text,Un buco nella parete ovest potrebbe essere un passaggio verso un altro luogo.
@@ -2257,7 +2257,7 @@ EventEstatuetaAltar.text,Tra i disegni di quell’altare c’è un incavo.
 EventAdicionarCaverna.text,"La roccia è stata lavorata per creare una camera artificiale. Dà l’impressione di essere un’uscita, o un ingresso segreto, di quella parte del tempio.\n\n{qst:ADDTILE}{c:TileCaverna}{qst:ENDTILE}"
 TokenInteracaoSalaPrincipal.text,Una porta di pietra. Dall’altra parte qualcuno sta dicendo qualcosa.
 EventInteracaoCultista.text,L’uomo con tunica e cappuccio è molto nervoso e spaventato.
-EventCultistaTeste.text,"Si guarda intorno terrorizzato, come se qualcosa potesse ucciderlo da un momento all’altro.\nNon sembra molto disposto a parlare.\n\n{qst:TESTINFLUENCE}"
+EventCultistaTeste.text,"Si guarda intorno terrorizzato, come se qualcosa potesse ucciderlo da un momento all’altro.\nNon sembra molto disposto a parlare {qst:TESTINFLUENCE}."
 EventCultistaFalha.text,Non si calma ed è ancora terrorizzato.
 EventCultistaSucesso.text,"Si calma un po’, ma è ancora molto spaventato.\nInsisti per ottenere qualche informazione.\n\n<i>Va bene! Dirò tutto quello che vuoi, ma portami a un’uscita.</i>\n\nOgni volta che ti muovi, il cultista ti segue."
 TokenInteracaoDesabamento.text,Vuoi guardare il murale?
@@ -2288,7 +2288,7 @@ EventAdicionarBuscaSalaArruinada2.text,"Alcune delle pietre a terra sono stranam
 EventAdicionarBuscaSalaArruinada.text,"C’è un murale sulla parete opposta.\n\n{qst:ADDSEA}"
 EventAdicionarCultistaSalaArruinada.text,"C’è una persona in ginocchio che piagnucola.\n\n{qst:ADDPERSON}"
 TokenBuscaSalaArruinada2.text,Tra le pietre sparse alla rinfusa, alcune sono incastrate con molto ordine.
-EventBusca2SalaArruinadaTeste.text,"Ci sono pietre piuttosto grandi e pesanti, ma che si possono spostare.\n\n{qst:TESTSTRENGTH}\n\nSe possiedi {c:QItemCmCanoDeChumbo}, {c:QItemCmPeCabra}, {c:QItemCmPa}, {c:QItemCmPaDeCarvao} o {c:QItemCmPicareta}, tira 2 dadi aggiuntivi."
+EventBusca2SalaArruinadaTeste.text,"Ci sono pietre piuttosto grandi e pesanti, ma che si possono spostare {qst:TESTSTRENGTH}.\n\nSe possiedi {c:QItemCmCanoDeChumbo}, {c:QItemCmPeCabra}, {c:QItemCmPa}, {c:QItemCmPaDeCarvao} o {c:QItemCmPicareta}, tira 2 dadi aggiuntivi."
 EventBusca2SalaArruinadaTesteFalhaNada.text,Devi metterci più forza.
 EventBusca2SalaArruinadaTesteFalhaItem.text,"Hai una presa salda, ma la pietra ricade dov’era e ti trascina con sé, facendoti perdere qualcosa.\n\nLascia cadere 1 oggetto casuale."
 EventBusca2SalaArruinadaTesteFalhaDano.text,"Non hai abbastanza forza: la pietra ti sfugge di mano e ti ferisce leggermente.\n\n{qst:SUFFER1} {qst:FDDAMAGE}."
@@ -2331,7 +2331,7 @@ EventAvaliacaoEstatuetasCorreta.text,Vedi un bagliore uscire dalla statuetta dav
 EventAdicionarSalaPrincipal.text,"Oltre la porta a sud c’è un’ampia camera con piastrelle colorate, illuminata da torce su tutte le pareti.\n\n{qst:ADDTILE}{c:TileSalaPrincipal}{qst:ENDTILE}\n{qst:ADDWALL}"
 EventAdicionarInteracaoCaverna2.text,A sud c’è l’imboccatura di una caverna.
 TokenExploracaoDesabamento2.text,La porta è molto deformata, ma si può aprire.
-EventExploracaoDesabamentoTeste.text,"La porta è tutta deformata. Per aprirla bisogna fare uno sforzo.\n\n{qst:TESTSTRENGTH}"
+EventExploracaoDesabamentoTeste.text,"La porta è tutta deformata. Per aprirla bisogna fare uno sforzo {qst:TESTSTRENGTH}."
 EventExploracaoDesabamentoTesteFalha.text,La porta si muove appena.
 EventExploracaoDesabamentoTesteSucesso.text,La porta cede e si apre.
 EventRemoverInvestigadoresFase3.text,Proprio davanti a te c’è una creatura.

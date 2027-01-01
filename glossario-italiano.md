@@ -37,7 +37,7 @@ Regola generale: dove possibile si segue lo stile dell'app ufficiale italiana di
 | Receba a condição X | Diventa x |
 | Sofra 1 Dano voltado para baixo | Subisci 1 danno a faccia in giù |
 | negado por ({will}) | ({will} nega) |
-| Faça um teste ({will};2) | Effettua una prova ({will}: 2) |
+| Faça um teste ({will};2) | ({will}: 2), in fondo alla frase descrittiva |
 | jogue 2 dados extras | tira 2 dadi aggiuntivi |
 | Virar os Horrores para baixo | Girare a faccia in giù gli orrori |
 | Largue um item aleatoriamente | Lascia cadere 1 oggetto casuale |
@@ -75,7 +75,7 @@ Regola generale: dove possibile si segue lo stile dell'app ufficiale italiana di
 | Passagem Secreta | passaggio segreto | U |
 | Porta | porta | U |
 | Parede | parete | U |
-| Fogo | fuoco | P |
+| Fogo | incendio | U |
 
 Nella narrazione, *mata* e *mato* diventano "foresta", "boscaglia" o "vegetazione", secondo il contesto.
 

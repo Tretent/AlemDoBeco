@@ -1,7 +1,7 @@
 .,Portuguese
 quest.name,Além do Beco
 quest.authors,Kempes J.
-quest.synopsys,Qual é a ligação um tabloide de fofocas e segredos sobre o mundo antigo?
+quest.synopsys,Qual é a ligação entre um tabloide de fofocas e segredos sobre o mundo antigo?
 quest.description,Um tabloide de fofocas passaria em branco para vocês... não fosse o fato de mencionar o filho do prefeito, sua internação em um manicômio e a citação sobre pessoas encapuzadas e uma porta que não existe em um beco abandonado.
 quest.authors_short,Kempes J.
 CONTINUE,Continuar
@@ -31,7 +31,7 @@ MONSTER,Faça aparecer um <color=#882>
 MONSTERF,Faça aparecer uma <color=#882>
 M01,Faça aparecer um <color=#882>Cultista</color> como indicado.
 M02,Faça aparecer um <color=#882>Abissal</color> como indicado.
-M03,Faça aparecer um <color=#882>Híbrido de Abiçal</color> como indicado.
+M03,Faça aparecer um <color=#882>Híbrido de Abissal</color> como indicado.
 M04,Faça aparecer uma <color=#882>Turba</color> como indicado.
 M05,Faça aparecer um <color=#882>Homem-Serpente</color> como indicado.
 M06,Faça aparecer um <color=#882>Guardião do Templo</color> como indicado.
@@ -61,7 +61,7 @@ FUHORRORS,<color=#2d2>Horrores</color> voltados para cima
 FDDAMAGES,<color=#d22>Danos</color> voltados para baixo
 FUDAMAGES,<color=#d22>Danos</color> voltados para cima
 STUNNED,Receba a condição <b>Atordoado</b>.
-DAZED,Receba a condição <b>Atordoado</b>.
+DAZED,Receba a condição <b>Desorteado</b>.
 POISONED,Receba a condição <b>Envenenado</b>.
 HIPNO,Receba a condição <b>Hipnotizado</b>.
 LOST,Receba a condição <b>Perdido no Tempo e Espaço</b>.
@@ -1492,7 +1492,7 @@ EventPortal.button2,{qst:CANCEL}
 SpawnBasiliscoG.button1,{qst:CONTINUE}
 SpawnCaverna1.text,{qst:M05}
 SpawnCaverna2.text,{qst:M07}
-SpawnCaverna3.text,{qst:MO06}
+SpawnCaverna3.text,{qst:M06}
 SpawnFlorestaPessoa11.text,{qst:M03}
 SpawnFlorestaPessoa17.text,{qst:M03}
 SpawnFlorestaPessoa16.text,{qst:M03}
@@ -1805,7 +1805,7 @@ Event1BuscaOCorredorCultoBuscaSucessoChave.text,"Olhando bem de frente, dá para
 Event1BuscaOCorredorCultoBuscaSucessoComum.text,"Olhando bem de frente, dá para perceber que há uma disposição específica de itens naquelas prateleiras.\n\nTudo parece formar um grande círculo vertical com algo no meio.\n\nFormando um círculo maior, 16 frascos estão preenchidos com um líquido de cor vermelha escura. Formando um círculo menor, 6 pequenas tigelas contêm tipos diferentes de ervas.\n\nNo centro, há um pergaminho."
 EventBuscaArmazemChave0.text,Apesar do restante do lugar ser um armazém sem nada em específico, o conteúdo da caixa parece ter sido cuidadosamente colocado ali.
 Event1BuscaECorredorAcao.text,"Uma tábua sob o tapete parece estar muito mal encaixada.\nPode ser que haja algo sob o assoalho.\n\n{qst:TESTSTRENGTH2}\n\nReceba um dado extra se tiver {c:QItemCmPa}, {c:QItemCmPaDeCarvao} ou {c:QItemCmPeCabra}."
-Event1BuscaECorredorAcaoFalha.text,"Seu apoio na tábua escorrega e você cai no chão.\n\nUm item comum em posse do personagem cai no espaço subjacente deste cômodo."
+Event1BuscaECorredorAcaoFalha.text,"Seu apoio na tábua escorrega, você e suas posses se espalham ao chão.\n\nLargue um Item Comum no espaço adjacente deste cômodo."
 Event1BuscaECorredorAcaoSucesso.text,"A tábua resiste, mas ela e uma segunda tábua se soltam do chão.\n\nVocê enfia a mão e pega algo que está escondido ali."
 Event1BuscaECorredorAcaoSucessoPistas.text,|||Você pega um envelope.\n\nEle contém os nomes de todos os {var:Cultistas} cultistas que estão neste lugar.\nDiz que eles devem permanecer ali até que todos os objetivos na cidade sejam cumpridos e, depois, comprem passagens para "lá" o mais rápido possível.\n\n{qst:REC3CLUE}|||
 TokenBuscaQuartoS.text,Um criado-mudo de madeira envelhecida, mas resistente, perto da parede oeste deste cômodo.
@@ -2292,7 +2292,7 @@ EventBusca2SalaArruinadaTeste.text,"Há pedras meio grandes e bem pesadas, mas q
 EventBusca2SalaArruinadaTesteFalhaNada.text,Você precisa fazer mais força.
 EventBusca2SalaArruinadaTesteFalhaItem.text,"Você segura firme, mas a pedra tomba para onde estava e você cai com ela, derrubando algo.\n\nLargue um item aleatoriamente."
 EventBusca2SalaArruinadaTesteFalhaDano.text,"Você não tem força suficiente, a pedra escapa de sua mão e te machuca um pouco.\n\n{qst:SUFFER1} {qst:FDDAMAGE}."
-EventAdicionarCamaraIluminada.text,"A sala não é grande e há buracos nas paredes por onde entra iluminação de algum lugar lá em cima, talvez de tochas ou lampiões.\n\n{qst:ADDTILE}{c:TileSalaArruinada}{qst:ENDTILE}"
+EventAdicionarCamaraIluminada.text,"A sala não é grande e há buracos nas paredes por onde entra iluminação de algum lugar lá em cima, talvez de tochas ou lampiões.\n\n{qst:ADDTILE}{c:TileCamaraIluminada}{qst:ENDTILE}"
 EventAdicionarPassagemCamaraIluminda.text,"O túnel sobe um pouco e termina em uma parede de tijolos bastante mal encaixados.\nVocê empurra os tijolos e eles caem, revelando a saída.\n\n{qst:ADDSEC}"
 EventMoverSalaArruinada0.text,Você se esgueira pelo túnel até o outro espaço.
 EventMoverCamaraIluminda.text,Você se esgueira pelo túnel até o outro espaço.
@@ -2308,7 +2308,7 @@ EventAdicionarInteracaoEstatuas.text,"Há um orifício octogonal no chão.\n\n{q
 EventAdicionarExploracaoEstatuas2.text,"Na parede oeste há uma porta.\n\n{qst:ADDEXP}"
 EventAdicionarInteracaoSalaPrincipal.text,"Há uma porta de pedra na parede sul e há sons por trás dela.\n\n{qst:ADDINT}"
 EventAdicionarExploracaoEstatuas1.text,"Há uma porta na parede leste e está bastante empenada.\n\n{qst:ADDEXP}"
-EventExploracaoEstatuas2.text,A porta na parede leste está bastante marcada por arranhões e golpes.
+EventExploracaoEstatuas2.text,A porta na parede oeste está bastante marcada por arranhões e golpes.
 EventExploracaoCamara2.text,"A porta possui alguns buracos que atravessam até o outro lado.\nEstá escuro do outro lado."
 EventAdicionarCamara.text,"A câmara é estreita e se estende no sentido leste-oeste.\nHá jarros quebrados e algumas estatuetas quebradas.\n\nManchas de sangue fresco evidenciam um conflito recente.\n\nAdicione <color=#a73>{c:TileCamara}</color> como indicado."
 EventAdicionarExploracaoCamara1.text,"Há uma porta de pedra na parede sul.\n\n{qst:ADDEXP}"
@@ -2339,7 +2339,7 @@ SpawnHomemSerpenteDesabamento.text,"Você vê uma criatura que lembra uma serpen
 SpawnHorrorCacadorDesabamento.text,"Uma grande cobra com asas voa sobre os escombros.\n\n{qst:M08}"
 SpawnGuardiaoDesabamento.text,"Você vê uma criatura que lembra uma serpente e um humano, ao mesmo tempo, virando-se na sua direção.\n\n{qst:M06}"
 SpawnSerpentePlumadaDesabamento.text,"Uma grande cobra com asas voa sobre os escombros.\n\n{qst:M07}"
-SpawnHomemSerpenteSalaArruinada.text,"Por um instante você pensa que é uma pessoa segurando armas cortantes, mas a falta de pernas te faz mudar de ideia. É uma serpente segurando armas cortantes.\n\n{qst:M06}"
+SpawnHomemSerpenteSalaArruinada.text,"Por um instante você pensa que é uma pessoa segurando armas cortantes, mas a falta de pernas te faz mudar de ideia. É uma serpente segurando armas cortantes.\n\n{qst:M05}"
 SpawnHorrorCacadorSalaArruinada.text,"Perto do teto da sala há uma serpente voando aterrorizantemente.\n\n{qst:M08}"
 SpawnGuardiaoSalaArruinada.text,"Por um instante você pensa que é uma pessoa bastante musculosa, mas a falta de pernas te faz mudar de ideia. É uma serpente com braços muito musculosos.\n\n{qst:M06}"
 SpawnSerpentePlumadaSalaArruinada.text,"Perto do teto da sala há uma serpente voando aterrorizantemente.\n\n{qst:M07}"
@@ -2407,7 +2407,7 @@ EventDanoSerpentes.text,<b>Cause {var:danoMonstros} de Dano a todos os monstros.
 EventBasiliscoCresce.text,Cada vez mais rapidamente, o basilisco parece estar maior.
 UITextoMorteInvestigadorFase3SemBoss.uitext,"Vocês enfrentaram muitos perigos, mas não chegaram nem a ver o verdadeiro mal existente naquele templo.\n\nVocês falharam e o restante do mundo pagará o preço disso."
 EventRevelarCamaraPrincipal.text,Uma porta se abre sozinha.
-EventDanoMonstrosMenores.text,<b>Todos os monstros menores que o {qst:BASILISCO} sofrem {var:danoMonstros}.</b>
+EventDanoMonstrosMenores.text,<b>Todos os monstros menores que o {qst:BASILISCO} sofrem {var:danoMonstros} de Dano.</b>
 TokenBuscaSalaArruinada.text,Um mural com gravuras antigas.
 EventBuscaSalaArruinada.text,Na parede oposta à porta, há um mural com escrita pictográfica.
 TokenBuscaCamaraIluminada.text,Algo brilha em meio a um círculo desenhado no chão e a um facho de luz.
